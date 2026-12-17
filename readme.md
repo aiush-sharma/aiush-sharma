@@ -36,7 +36,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="52" alt="CSS3" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" width="52" alt="Vue.js" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="52" alt="Next.js" />
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Wordpress-Logo.svg/1280px-Wordpress-Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20210511042647" alt="WordPress" />
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Wordpress-Logo.svg/1280px-Wordpress-Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20210511042647"  width="52" alt="WordPress" />
 </p>
 
 ## Contribution Graph
