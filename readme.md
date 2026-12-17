@@ -19,9 +19,8 @@
 ## About Me
 
 - **Academic Profile:** B.Sc. CSIT Student (4th Semester) at Tribhuvan University, Nepal.
-- **Core Specialization:** Full-stack development with a strong focus on intuitive UI/UX design architecture.
-- **Development Focus:** Engineering high-performance production web applications and scalable, monetization-ready plugins.
-- **Engineering Standards:** Committed to writing clean, responsive, accessible, and thoroughly tested code optimized for SEO.
+- **Expertise** Full stack development with a strong focus on  UI/UX design architecture.
+- **Work:** Developing production ready websites and  standard custom plugins.
 
 ## Languages
 
