@@ -42,5 +42,5 @@
 ## Contribution Graph
 
 <p align="center">
-  <img src="https://imgs.search.brave.com/nMyyFO6F2bDA1rIv7aPYP6RWSQ1QgndwXxfPuOZaHk0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9hc3Nl/dHMuaW5zaWdodG1l/ZGlhZ3JvdXAuaW8v/bWVkaWEvd3AtY29u/dGVudC91cGxvYWRz/LzIwMjMvMDIvMVlx/eHRybTN0ZklKVHBm/VFVOZ0lNX1EucG5n" width="100%" alt="Contribution Graph" />
+  <img src="https://ghchart.rshah.org/aiush-sharma" width="100%" alt="Contribution Graph" />
 </p>
